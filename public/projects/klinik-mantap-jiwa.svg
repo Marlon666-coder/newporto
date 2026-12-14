@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F1F1"/><stop offset="1" stop-color="#DDE6EE"/></linearGradient>
+    <radialGradient id="orb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#E8F1F1"/><stop offset="1" stop-color="#2F6F73" stop-opacity=".35"/></radialGradient>
+    <radialGradient id="glow" cx=".8" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect x="120" y="120" width="1360" height="800" rx="36" fill="#fff" opacity=".45" stroke="#fff" stroke-width="2"/>
+  <circle cx="170" cy="168" r="9" fill="#171717" opacity=".12"/><circle cx="200" cy="168" r="9" fill="#171717" opacity=".12"/><circle cx="230" cy="168" r="9" fill="#171717" opacity=".12"/>
+  <rect x="600" y="152" width="400" height="32" rx="16" fill="#fff" opacity=".8"/>
+  
+    <rect x="180" y="250" width="260" height="610" rx="22" fill="#fff" opacity=".75"/>
+    <rect x="210" y="290" width="150" height="14" rx="7" fill="#2F6F73" opacity="0.16"/><rect x="210" y="352" width="125" height="14" rx="7" fill="#2F6F73" opacity="0.55"/><rect x="210" y="414" width="100" height="14" rx="7" fill="#2F6F73" opacity="0.16"/><rect x="210" y="476" width="150" height="14" rx="7" fill="#2F6F73" opacity="0.16"/><rect x="210" y="538" width="125" height="14" rx="7" fill="#2F6F73" opacity="0.16"/><rect x="210" y="600" width="100" height="14" rx="7" fill="#2F6F73" opacity="0.16"/>
+    <rect x="470" y="250" width="290" height="150" rx="22" fill="#fff" opacity=".8"/><rect x="500" y="290" width="90" height="12" rx="6" fill="#171717" opacity=".18"/><rect x="500" y="325" width="140" height="34" rx="10" fill="#2F6F73" opacity=".22"/><rect x="790" y="250" width="290" height="150" rx="22" fill="#fff" opacity=".8"/><rect x="820" y="290" width="90" height="12" rx="6" fill="#171717" opacity=".18"/><rect x="820" y="325" width="160" height="34" rx="10" fill="#2F6F73" opacity=".22"/><rect x="1110" y="250" width="290" height="150" rx="22" fill="#fff" opacity=".8"/><rect x="1140" y="290" width="90" height="12" rx="6" fill="#171717" opacity=".18"/><rect x="1140" y="325" width="180" height="34" rx="10" fill="#2F6F73" opacity=".22"/>
+    <rect x="470" y="430" width="930" height="430" rx="22" fill="#fff" opacity=".8"/>
+    <polyline points="520,790 640,700 760,740 880,610 1000,660 1120,540 1240,590 1350,500" fill="none" stroke="#2F6F73" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="120" y="936" width="1360" height="44" rx="22" fill="#171717" opacity=".86"/>
+    <text x="150" y="964" fill="#fff" font-size="17" letter-spacing="3">SCREENSHOT PLACEHOLDER · KLINIK MANTAP JIWA — SMART HEALTHCARE MANAGEMENT SYSTEM</text>
+    <text x="1450" y="964" fill="#fff" opacity=".6" font-size="15" text-anchor="end">replace public/projects/klinik-mantap-jiwa.svg</text>
+  </g>
+</svg>

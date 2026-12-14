@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F3EF"/><stop offset="1" stop-color="#E8ECF0"/></linearGradient>
+    <radialGradient id="orb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#F5F3EF"/><stop offset="1" stop-color="#8C7A56" stop-opacity=".35"/></radialGradient>
+    <radialGradient id="glow" cx=".8" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect x="120" y="120" width="1360" height="800" rx="36" fill="#fff" opacity=".45" stroke="#fff" stroke-width="2"/>
+  <circle cx="170" cy="168" r="9" fill="#171717" opacity=".12"/><circle cx="200" cy="168" r="9" fill="#171717" opacity=".12"/><circle cx="230" cy="168" r="9" fill="#171717" opacity=".12"/>
+  <rect x="600" y="152" width="400" height="32" rx="16" fill="#fff" opacity=".8"/>
+  
+    <rect x="180" y="270" width="760" height="40" rx="12" fill="#171717" opacity=".14"/>
+    <rect x="180" y="330" width="620" height="40" rx="12" fill="#171717" opacity=".14"/>
+    <rect x="180" y="410" width="420" height="16" rx="8" fill="#171717" opacity=".08"/>
+    <rect x="180" y="440" width="380" height="16" rx="8" fill="#171717" opacity=".08"/>
+    <rect x="180" y="500" width="180" height="56" rx="28" fill="#8C7A56" opacity=".35"/>
+    <rect x="1000" y="250" width="420" height="610" rx="30" fill="#fff" opacity=".7"/>
+    <circle cx="1210" cy="520" r="120" fill="#8C7A56" opacity=".14"/>
+    <rect x="180" y="640" width="230" height="220" rx="22" fill="#fff" opacity=".75"/><rect x="440" y="640" width="230" height="220" rx="22" fill="#fff" opacity=".75"/><rect x="700" y="640" width="230" height="220" rx="22" fill="#fff" opacity=".75"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="120" y="936" width="1360" height="44" rx="22" fill="#171717" opacity=".86"/>
+    <text x="150" y="964" fill="#fff" font-size="17" letter-spacing="3">SCREENSHOT PLACEHOLDER · PROJECT 06 — WEBSITE</text>
+    <text x="1450" y="964" fill="#fff" opacity=".6" font-size="15" text-anchor="end">replace public/projects/project-06.svg</text>
+  </g>
+</svg>
