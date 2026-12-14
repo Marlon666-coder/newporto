@@ -8,8 +8,8 @@ export const profile = {
   role: "Creative Developer",
   tagline: "Building Digital Experiences.",
   headline: "Turning Ideas Into Extraordinary Digital Experiences.",
-  /** Put your photo at /public/images/profile.jpg and set this to "/images/profile.jpg". */
-  photo: null as string | null,
+  /** Photo lives at /public/profile.jpg. Replace the file to change it (keep the 4:5 portrait crop). */
+  photo: "/profile.jpg" as string | null,
   intro:
     "I'm Marlo — a Computer Science student at BINUS University and a creative developer. I'm interested in technology, programming, digital products and modern web experiences, and I enjoy the space where clean engineering meets thoughtful design.",
   philosophy:

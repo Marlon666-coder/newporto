@@ -65,7 +65,7 @@ The six screenshots in `public/projects/*.svg` are **labelled placeholders**. Re
 
 ### Profile photo
 
-Save `public/images/profile.jpg` (portrait, about 4:5) and set `photo: "/images/profile.jpg"` in `data/profile.ts`.
+The photo is `public/profile.jpg` (portrait, about 4:5). Replace that file to change it; `photo` in `data/profile.ts` points to it.
 
 ### Contact links
 
